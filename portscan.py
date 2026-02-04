@@ -1,6 +1,6 @@
 import socket
 
-host = "bancocn.com"
+host = "quasarflow.dev"
 
 for port in range(1, 10000):
     sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)

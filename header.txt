@@ -1,0 +1,14 @@
+GET /cat.php?id=1 HTTP/1.1
+Host: www.bancocn.com
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:140.0) Gecko/20100101 Firefox/140.0
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+Accept-Language: en-US,en;q=0.5
+Accept-Encoding: gzip, deflate
+Referer: http://www.bancocn.com/cat.php?id=1&__cf_chl_tk=w3moG4WvfRexPOAMa4qWwycav1ZDz5SJdEXDnnli3Mo-1770164735-1.0.1.1-J2dzQMQYG5lp6rIjFFooTwiiFhFM.5GGSuZt5KXiXdk
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 2755
+Origin: http://www.bancocn.com
+Connection: keep-alive
+Cookie: cf_clearance=9SvYKs0LBFWGzGjcjupSZHAJnMerxwtqxRzbcISSMsE-1770164741-1.2.1.1-jqqRSNpjvEJameovY5tqCLp.UM07pAhhwjfmExs6_2lAvZK5.4m.A0GZN5nFWvc5.8m1fKz_F9lEjqkr9hGdB0JyEJ95.5o8nvafu56j7ybDoFN72g8CRK.zADoUP6wNMNWguvM4mi93SYqZ_xoza44lmEFtRQ.DV9WH47G1aoML6IyrTDKAPmGiL_hN3IWZbJu3Tq_5eyNQmguNflD9n0y2xKaC2gxIb8ecqI_bcN0; PHPSESSID=m2chmoinbo34eb5j5r6cv0vq30
+Upgrade-Insecure-Requests: 1
+Priority: u=0, i

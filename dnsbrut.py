@@ -1,10 +1,10 @@
 import dns.resolver
 
 res = dns.resolver.Resolver()
-archive = open("/home/jeiel/ferraments_creting_hack/wordlist.txt", "r")
+archive = open("/home/kali/ferraments_creting_hack/wordlist.txt", "r")
 subdominios = archive.read().splitlines()
 
-alvo = "bancocn.com"
+alvo = "quasarflow.dev"
 
 for sub in subdominios:
     try:
